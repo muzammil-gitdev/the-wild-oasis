@@ -3,6 +3,8 @@ import CabinList from "../_components/CabinList";
 import Spinner from "../_components/Spinner";
 import { getCabin } from "../_lib/data-service";
 
+// export const revalidate = 10;
+
 export const metadata = {
   title: "Cabins",
 };
